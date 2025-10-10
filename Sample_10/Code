@@ -1,0 +1,5 @@
+select customer_id, customer_name, tip_amount
+from customer_review
+where customer_name like "%kate"
+order by tip_amount
+limit 1;
